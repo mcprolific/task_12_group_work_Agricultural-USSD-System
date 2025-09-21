@@ -1,0 +1,32 @@
+[
+    {
+        "fullname": "saka idris",
+        "username": "saka",
+        "password": "saka",
+        "role": "Buyer",
+        "business_location": "Abeokuta",
+        "products": "Cassava",
+        "capacity": "small",
+        "contact_method": "08133274250"
+    },
+    {
+        "fullname": "olamide ajayi",
+        "username": "olami",
+        "password": "olami",
+        "role": "Farmer",
+        "farm_location": "Abuja",
+        "crops": "Cassava",
+        "farm_size": "800",
+        "years_experience": "5"
+    },
+    {
+        "fullname": "Ade",
+        "username": "ade",
+        "password": "ade",
+        "role": "Farmer",
+        "farm_location": "Lagos",
+        "crops": "Rice",
+        "farm_size": "840",
+        "years_experience": "9"
+    }
+]

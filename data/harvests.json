@@ -1,0 +1,14 @@
+[
+    {
+        "farmer_username": "olami",
+        "crop_name": "Cassava",
+        "quantity": "500",
+        "price": "20000"
+    },
+    {
+        "farmer_username": "olami",
+        "crop_name": "Cassava",
+        "quantity": "20",
+        "price": "25000"
+    }
+]
